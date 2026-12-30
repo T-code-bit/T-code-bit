@@ -1,6 +1,15 @@
-<!-- TRIBAL TECH NEXUS — premium profile README. Centered, no emojis, readable in dark and light themes. Every claim below is real. -->
+<!-- TRIBAL TERMINAL — original venom energy, premium and honest. Centered, no emojis. Every claim below is real. -->
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:050D1F,45:0B1F3A,80:1E3A5F,100:8A6D1F&height=230&section=header&text=BRIAN%20OLELA&fontSize=64&fontColor=ffffff&animation=twinkling&fontAlign=50&fontAlignY=40&desc=TRIBAL%20TECH%20NEXUS%20%20-%20the%20home%20of%20Technology&descSize=20&descAlign=50&descAlignY=62" alt="Brian Olela — Tribal Tech Nexus, the home of Technology" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D0221,30:3B0764,55:9D174D,80:EA580C,100:F59E0B&height=260&section=header&text=TRIBAL%20TERMINAL&fontSize=68&fontColor=ffffff&animation=twinkling&fontAlign=50&fontAlignY=38&desc=BRIAN%20OLELA%20%20%7C%20%20TRIBAL%20TECH%20NEXUS%20-%20the%20home%20of%20Technology&descSize=19&descAlign=50&descAlignY=60" alt="Tribal Terminal — Brian Olela, Tribal Tech Nexus, the home of Technology" width="100%"/>
+
+<br/>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=27&duration=2200&pause=500&color=F472B6&center=true&vCenter=true&width=950&lines=HYPERDRIVE+ENGAGED...;FOUNDER+%26+CEO%3A+TRIBAL+TECH+NEXUS;CTO%3A+M-PLOY+%7C+ELDORET%2C+KENYA;BUILDING+PLATFORMS+THAT+SHIP+LIVE;SMILE+%E2%80%94+YOU+DON%27T+OWN+ALL+THE+PROBLEMS#gh-dark-mode-only" alt="Hyperdrive typing animation"/>
+</p>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=27&duration=2200&pause=500&color=9D174D&center=true&vCenter=true&width=950&lines=HYPERDRIVE+ENGAGED...;FOUNDER+%26+CEO%3A+TRIBAL+TECH+NEXUS;CTO%3A+M-PLOY+%7C+ELDORET%2C+KENYA;BUILDING+PLATFORMS+THAT+SHIP+LIVE;SMILE+%E2%80%94+YOU+DON%27T+OWN+ALL+THE+PROBLEMS#gh-light-mode-only" alt="Hyperdrive typing animation"/>
+</p>
 
 <br/>
 
@@ -11,37 +20,67 @@
 <p align="center">
   I build premium, phone-first platforms from <strong>Eldoret, Kenya</strong> —<br/>
   websites, M-Pesa payment software, employability tools and WiFi billing<br/>
-  for businesses, PBOs, schools, clinics and jobseekers. Shipped live. Verified on real phones.
+  for businesses, PBOs, schools, clinics and jobseekers.<br/>
+  <strong>Shipped live. Verified on real phones. No filler.</strong>
 </p>
 
 <br/>
 
 <p align="center">
-  <a href="https://www.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/TRIBAL_TECH_NEXUS-8A6D1F?style=for-the-badge&labelColor=050D1F" alt="Tribal Tech Nexus"/></a>
-  <a href="https://brianolela.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/PORTFOLIO-1E3A5F?style=for-the-badge&labelColor=050D1F" alt="Portfolio"/></a>
-  <a href="https://www.go-mploy.com"><img src="https://img.shields.io/badge/M--PLOY-0E6B6B?style=for-the-badge&labelColor=050D1F" alt="M-Ploy"/></a>
-  <a href="https://wa.me/254793264418"><img src="https://img.shields.io/badge/WHATSAPP-1B7A43?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=050D1F" alt="WhatsApp"/></a>
+  <a href="https://www.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/TRIBAL_TECH_NEXUS-EA580C?style=for-the-badge&labelColor=0D0221" alt="Tribal Tech Nexus"/></a>
+  <a href="https://brianolela.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/PORTFOLIO-9D174D?style=for-the-badge&labelColor=0D0221" alt="Portfolio"/></a>
+  <a href="https://www.go-mploy.com"><img src="https://img.shields.io/badge/M--PLOY-0E7490?style=for-the-badge&labelColor=0D0221" alt="M-Ploy"/></a>
+  <a href="https://wa.me/254793264418"><img src="https://img.shields.io/badge/WHATSAPP-15803D?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0D0221" alt="WhatsApp"/></a>
 </p>
 
 <br/>
 
 <table>
   <tr>
-    <td align="center" width="25%"><strong>Founder &amp; CEO</strong><br/>Tribal Tech Nexus<br/><em>- the home of Technology</em></td>
-    <td align="center" width="25%"><strong>CTO</strong><br/>M-Ploy<br/>go-mploy.com</td>
-    <td align="center" width="25%"><strong>Base</strong><br/>Eldoret, Kenya<br/>Remote everywhere</td>
-    <td align="center" width="25%"><strong>Google Rating</strong><br/>4.9 from 7 reviews<br/>TRIBAL NEXUS</td>
+    <td align="center" width="25%"><strong>FOUNDER &amp; CEO</strong><br/>Tribal Tech Nexus<br/><em>- the home of Technology</em></td>
+    <td align="center" width="25%"><strong>CTO</strong><br/>M-Ploy<br/><code>go-mploy.com</code></td>
+    <td align="center" width="25%"><strong>BASE</strong><br/>Eldoret, Kenya<br/>Remote everywhere</td>
+    <td align="center" width="25%"><strong>GOOGLE RATING</strong><br/>4.9 from 7 reviews<br/>TRIBAL NEXUS</td>
   </tr>
 </table>
 
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:9D174D,100:F59E0B&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Featured Live Work</h2>
+<h2 align="center">SYSTEM BOOT SEQUENCE</h2>
+
+```text
+  ████████╗██████╗░██╗██████╗░░█████╗░██╗░░░░░
+  ╚══██╔══╝██╔══██╗██║██╔══██╗██╔══██╗██║░░░░░
+  ░░░██║░░░██████╔╝██║██████╔╝███████║██║░░░░░
+  ░░░██║░░░██╔══██╗██║██╔══██╗██╔══██║██║░░░░░
+  ░░░██║░░░██║░░██║██║██████╔╝██║░░██║███████╗
+  ░░░╚═╝░░░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝╚══════╝
+
+  > USER_ID   : TRIBAL [AUTHORIZED]
+  > NAME      : Brian Olela
+  > BASE      : Eldoret, Kenya — building remotely
+  > ROLE      : Founder & CEO, Tribal Tech Nexus · CTO, M-Ploy
+  > STACK     : TypeScript · React · Node.js · Supabase
+  > MISSION   : Premium platforms for real Kenyan businesses
+  > STATUS    : [████████████████████████████████] BUILDING
+```
+
+<p align="center"><em>"Smile — you don't own all the problems."</em></p>
+<p align="center"><strong>Build it premium. Build it real. Verify it on the phone. Then ship it.</strong></p>
+
+<br/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:EA580C,100:3B0764&height=4" alt="Divider" width="100%"/>
+
+<br/>
+
+<h2 align="center">LIVE TRANSMISSIONS</h2>
 
 <p align="center">Real products, live on the internet.<br/>Open them. Use them. Judge the work.</p>
 
@@ -96,63 +135,44 @@
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,50:9D174D,100:EA580C&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">What I Build</h2>
+<h2 align="center">WHAT I BUILD</h2>
 
 <br/>
 
 <table>
   <tr>
-    <td align="center" width="33%" valign="top">
-      <strong>Full-Stack Platforms</strong><br/><br/>
-      TypeScript, React, Next.js,<br/>Node.js and Supabase —<br/>from idea to live product.
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>M-Pesa Payments</strong><br/><br/>
-      Daraja STK Push, Till software<br/>and Paystack backup rails —<br/>confirmed by callback, never assumed.
-    </td>
-    <td align="center" width="34%" valign="top">
-      <strong>Premium Websites</strong><br/><br/>
-      Phone-first sites for PBOs, schools,<br/>clinics, hotels and SMEs —<br/>beautiful on every screen.
-    </td>
+    <td align="center" width="33%" valign="top"><strong>Full-Stack Platforms</strong><br/><br/>TypeScript, React, Next.js,<br/>Node.js and Supabase —<br/>from idea to live product.</td>
+    <td align="center" width="33%" valign="top"><strong>M-Pesa Payments</strong><br/><br/>Daraja STK Push, Till software<br/>and Paystack backup rails —<br/>confirmed by callback, never assumed.</td>
+    <td align="center" width="34%" valign="top"><strong>Premium Websites</strong><br/><br/>Phone-first sites for PBOs, schools,<br/>clinics, hotels and SMEs —<br/>beautiful on every screen.</td>
   </tr>
   <tr>
-    <td align="center" width="33%" valign="top">
-      <strong>Employability Tech</strong><br/><br/>
-      Verified jobs, ATS CV tools,<br/>skills academy and<br/>employer dashboards.
-    </td>
-    <td align="center" width="33%" valign="top">
-      <strong>WiFi Billing</strong><br/><br/>
-      Captive-portal packages, vouchers<br/>and MikroTik-ready flows<br/>for hotspots and rentals.
-    </td>
-    <td align="center" width="34%" valign="top">
-      <strong>Security Hardening</strong><br/><br/>
-      Privacy, consent, locked-down data<br/>and safe defaults<br/>on every platform.
-    </td>
+    <td align="center" width="33%" valign="top"><strong>Employability Tech</strong><br/><br/>Verified jobs, ATS CV tools,<br/>skills academy and<br/>employer dashboards.</td>
+    <td align="center" width="33%" valign="top"><strong>WiFi Billing</strong><br/><br/>Captive-portal packages, vouchers<br/>and MikroTik-ready flows<br/>for hotspots and rentals.</td>
+    <td align="center" width="34%" valign="top"><strong>Security Hardening</strong><br/><br/>Privacy, consent, locked-down data<br/>and safe defaults<br/>on every platform.</td>
   </tr>
 </table>
 
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:EA580C,50:9D174D,100:0D0221&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Tech Stack</h2>
+<h2 align="center">WEAPONRY ARSENAL</h2>
 
 <br/>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase&theme=dark&perline=7#gh-dark-mode-only" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase&theme=dark&perline=7#gh-dark-mode-only" alt="Core stack"/>
 </p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase&theme=light&perline=7#gh-light-mode-only" alt="Tech stack"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase&theme=light&perline=7#gh-light-mode-only" alt="Core stack"/>
 </p>
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=tailwind,git,github,vercel,linux,vscode,figma&theme=dark&perline=7#gh-dark-mode-only" alt="Tools"/>
 </p>
@@ -163,90 +183,67 @@
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/M--Pesa_Daraja-1B7A43?style=for-the-badge&labelColor=050D1F" alt="M-Pesa Daraja"/>
-  <img src="https://img.shields.io/badge/Paystack-0E6B6B?style=for-the-badge&labelColor=050D1F" alt="Paystack"/>
-  <img src="https://img.shields.io/badge/Convex-3730A3?style=for-the-badge&labelColor=050D1F" alt="Convex"/>
-  <img src="https://img.shields.io/badge/Clerk-3730A3?style=for-the-badge&labelColor=050D1F" alt="Clerk"/>
-  <img src="https://img.shields.io/badge/WhatsApp_Integrations-1B7A43?style=for-the-badge&labelColor=050D1F" alt="WhatsApp integrations"/>
-  <img src="https://img.shields.io/badge/PWA_%2F_APK-1E3A5F?style=for-the-badge&labelColor=050D1F" alt="PWA and APK"/>
+  <img src="https://img.shields.io/badge/M--Pesa_Daraja-15803D?style=for-the-badge&labelColor=0D0221" alt="M-Pesa Daraja"/>
+  <img src="https://img.shields.io/badge/Paystack-0E7490?style=for-the-badge&labelColor=0D0221" alt="Paystack"/>
+  <img src="https://img.shields.io/badge/Convex-6D28D9?style=for-the-badge&labelColor=0D0221" alt="Convex"/>
+  <img src="https://img.shields.io/badge/Clerk-6D28D9?style=for-the-badge&labelColor=0D0221" alt="Clerk"/>
+  <img src="https://img.shields.io/badge/WhatsApp_Integrations-15803D?style=for-the-badge&labelColor=0D0221" alt="WhatsApp integrations"/>
+  <img src="https://img.shields.io/badge/PWA_%2F_APK-EA580C?style=for-the-badge&labelColor=0D0221" alt="PWA and APK"/>
 </p>
 
 <br/>
-<br/>
 
----
-
-<br/>
-
-<h2 align="center">The Terminal</h2>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=2500&pause=600&color=E8C766&center=true&vCenter=true&width=900&lines=%3E+USER_ID%3A+TRIBAL+%5BAUTHORIZED%5D;%3E+STATUS%3A+BUILDING;%3E+PLATFORMS%3A+LIVE;%3E+MOTTO%3A+Smile+%E2%80%94+you+don%27t+own+all+the+problems#gh-dark-mode-only" alt="Terminal typing animation"/>
-</p>
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=24&duration=2500&pause=600&color=8A6D1F&center=true&vCenter=true&width=900&lines=%3E+USER_ID%3A+TRIBAL+%5BAUTHORIZED%5D;%3E+STATUS%3A+BUILDING;%3E+PLATFORMS%3A+LIVE;%3E+MOTTO%3A+Smile+%E2%80%94+you+don%27t+own+all+the+problems#gh-light-mode-only" alt="Terminal typing animation"/>
-</p>
-
-```text
-  ████████╗██████╗░██╗██████╗░░█████╗░██╗░░░░░
-  ╚══██╔══╝██╔══██╗██║██╔══██╗██╔══██╗██║░░░░░
-  ░░░██║░░░██████╔╝██║██████╔╝███████║██║░░░░░
-  ░░░██║░░░██╔══██╗██║██╔══██╗██╔══██║██║░░░░░
-  ░░░██║░░░██║░░██║██║██████╔╝██║░░██║███████╗
-  ░░░╚═╝░░░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝╚══════╝
-
-  > NAME    : Brian Olela (Tribal)
-  > BASE    : Eldoret, Kenya — building remotely
-  > ROLE    : Founder & CEO, Tribal Tech Nexus · CTO, M-Ploy
-  > STACK   : TypeScript · React · Node.js · Supabase
-  > STATUS  : [████████████████████████████████] BUILDING
+```typescript
+const tribal = {
+  codeName: "TRIBAL",
+  base: "Eldoret, Kenya",
+  roles: ["Founder & CEO, Tribal Tech Nexus", "CTO, M-Ploy"],
+  stack: ["TypeScript", "React", "Next.js", "Node.js", "Supabase"],
+  payments: ["M-Pesa Daraja STK", "Paystack"],
+  rule: "Phone-first. Premium. Verified live before it is called done.",
+  motto: "Smile — you don't own all the problems.",
+};
 ```
 
 <br/>
-
-<p align="center"><em>"Smile — you don't own all the problems."</em></p>
-
-<p align="center">Build it premium. Build it real. Verify it on the phone. Then ship it.</p>
-
-<br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D0221,50:EA580C,100:F59E0B&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Snake Game</h2>
+<h2 align="center">INTERACTIVE MATRIX</h2>
 
 <p align="center">The contribution snake, Tribal style.</p>
 
 <br/>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="760"/>
+  <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="800"/>
 </p>
 
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:9D174D,100:3B0764&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Activity</h2>
+<h2 align="center">COMBAT RECORD</h2>
 
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=true&background=00000000&ring=E8C766&fire=E8C766&currStreakLabel=E8C766#gh-dark-mode-only" alt="Contribution streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=true&background=00000000&ring=F472B6&fire=EA580C&currStreakLabel=F472B6&sideLabels=F59E0B&dates=A78BFA#gh-dark-mode-only" alt="Contribution streak"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=default&hide_border=true&background=00000000&ring=8A6D1F&fire=8A6D1F&currStreakLabel=8A6D1F#gh-light-mode-only" alt="Contribution streak"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=default&hide_border=true&background=00000000&ring=9D174D&fire=EA580C&currStreakLabel=9D174D#gh-light-mode-only" alt="Contribution streak"/>
 </p>
 
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true#gh-dark-mode-only" alt="Contribution activity graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true&color=F472B6&line=EA580C&point=F59E0B#gh-dark-mode-only" alt="Contribution activity graph"/>
 </p>
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=github&hide_border=true&area=true#gh-light-mode-only" alt="Contribution activity graph"/>
@@ -255,29 +252,29 @@
 <br/>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Profile%20Views&color=8A6D1F&style=for-the-badge&labelColor=050D1F" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=1E3A5F&labelColor=050D1F" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=0E6B6B&labelColor=050D1F" alt="Stars"/>
+  <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Profile%20Views&color=EA580C&style=for-the-badge&labelColor=0D0221" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=9D174D&labelColor=0D0221" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=6D28D9&labelColor=0D0221" alt="Stars"/>
 </p>
 
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3B0764,50:EA580C,100:F59E0B&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Credentials</h2>
+<h2 align="center">TRAINING LOG</h2>
 
 <br/>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Diploma-Software_Development-8A6D1F?style=for-the-badge&labelColor=050D1F" alt="Diploma in Software Development"/>
-  <img src="https://img.shields.io/badge/BSc-Project_Planning_%26_Management-1E3A5F?style=for-the-badge&labelColor=050D1F" alt="BSc Project Planning and Management"/>
+  <img src="https://img.shields.io/badge/Diploma-Software_Development-EA580C?style=for-the-badge&labelColor=0D0221" alt="Diploma in Software Development"/>
+  <img src="https://img.shields.io/badge/BSc-Project_Planning_%26_Management-9D174D?style=for-the-badge&labelColor=0D0221" alt="BSc Project Planning and Management"/>
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/University_of_Eldoret-Graduating_Nov_2027-0E6B6B?style=for-the-badge&labelColor=050D1F" alt="University of Eldoret, graduating November 2027"/>
-  <img src="https://img.shields.io/badge/Kenya_Tech_Frontiers-2026_Graduate-3730A3?style=for-the-badge&labelColor=050D1F" alt="Kenya Tech Frontiers 2026 graduate"/>
+  <img src="https://img.shields.io/badge/University_of_Eldoret-Graduating_Nov_2027-0E7490?style=for-the-badge&labelColor=0D0221" alt="University of Eldoret, graduating November 2027"/>
+  <img src="https://img.shields.io/badge/Kenya_Tech_Frontiers-2026_Graduate-6D28D9?style=for-the-badge&labelColor=0D0221" alt="Kenya Tech Frontiers 2026 graduate"/>
 </p>
 
 <br/>
@@ -291,32 +288,28 @@
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:EA580C,100:9D174D&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Roadmap — 2027</h2>
+<h2 align="center">MISSION OBJECTIVES — 2027</h2>
 
 <br/>
 
-<p align="center">Launch M-Ploy officially and grow verified jobs and the Skills Academy</p>
-<p align="center">·</p>
-<p align="center">Grow Tribal Online Pay with more small businesses on their own Tills</p>
-<p align="center">·</p>
-<p align="center">Pilot Tribal Nexus WiFi captive portal with real hotspots</p>
-<p align="center">·</p>
-<p align="center">Turn more Eldoret, Kisumu and Nairobi SMEs and PBOs into live websites</p>
-<p align="center">·</p>
-<p align="center">Graduate BSc Project Planning and Management — November 2027</p>
+<p align="center">[ ] &nbsp; Launch M-Ploy officially and grow verified jobs and the Skills Academy</p>
+<p align="center">[ ] &nbsp; Grow Tribal Online Pay with more small businesses on their own Tills</p>
+<p align="center">[ ] &nbsp; Pilot Tribal Nexus WiFi captive portal with real hotspots</p>
+<p align="center">[ ] &nbsp; Turn more Eldoret, Kisumu and Nairobi SMEs and PBOs into live websites</p>
+<p align="center">[ ] &nbsp; Graduate BSc Project Planning and Management — November 2027</p>
 
 <br/>
 <br/>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9D174D,50:3B0764,100:0D0221&height=4" alt="Divider" width="100%"/>
 
 <br/>
 
-<h2 align="center">Let's Build Something</h2>
+<h2 align="center">OPEN CHANNELS</h2>
 
 <p align="center">
   Need a website, a platform, M-Pesa payments or WiFi billing<br/>
@@ -328,15 +321,19 @@
 <br/>
 
 <p align="center">
-  <a href="https://wa.me/254793264418"><img src="https://img.shields.io/badge/START_ON_WHATSAPP-1B7A43?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=050D1F" alt="Start on WhatsApp"/></a>
-  <a href="mailto:tribaltechnexus@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050D1F" alt="Email me"/></a>
-  <a href="https://www.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/VISIT_TRIBAL_TECH_NEXUS-8A6D1F?style=for-the-badge&labelColor=050D1F" alt="Visit Tribal Tech Nexus"/></a>
+  <a href="https://wa.me/254793264418"><img src="https://img.shields.io/badge/START_ON_WHATSAPP-15803D?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0D0221" alt="Start on WhatsApp"/></a>
+  <a href="mailto:tribaltechnexus@gmail.com"><img src="https://img.shields.io/badge/EMAIL_ME-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D0221" alt="Email me"/></a>
+  <a href="https://www.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/VISIT_TRIBAL_TECH_NEXUS-EA580C?style=for-the-badge&labelColor=0D0221" alt="Visit Tribal Tech Nexus"/></a>
+  <a href="https://brianolela.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/PORTFOLIO-9D174D?style=for-the-badge&labelColor=0D0221" alt="Portfolio"/></a>
 </p>
 
 <br/>
+
+<p align="center"><em>Signal received. Terminal stays open.</em></p>
+
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050D1F,45:0B1F3A,80:1E3A5F,100:8A6D1F&height=140&section=footer" alt="Footer banner" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:F59E0B,25:EA580C,55:9D174D,80:3B0764,100:0D0221&height=170&section=footer&animation=twinkling" alt="Venom footer banner" width="100%"/>
 
 <p align="center">
   <strong>TRIBAL TECH NEXUS</strong><br/>
