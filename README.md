@@ -8,8 +8,10 @@
 
 <h1 align="center">🚀 HYPERDRIVE TRIBAL TERMINAL 🚀</h1>
 
+<p align="center"><strong>⭐ TRIBAL TECH NEXUS ⭐</strong><br/><em>- the home of Technology</em></p>
+
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=32&duration=2500&pause=500&color=FF1493&center=true&vCenter=true&width=1200&lines=Initializing+Tribal+Protocol...;Founder+%26+CEO%2C+Tribal+Tech+Nexus;CTO%2C+M-Ploy+%E2%80%94+go-mploy.com;Building+platforms+from+Eldoret%2C+Kenya;Smile+%E2%80%94+you+don%27t+own+all+the+problems" alt="Typing Animation"/>
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=32&duration=2500&pause=500&color=FF1493&center=true&vCenter=true&width=1200&lines=Initializing+Tribal+Protocol...;Tribal+Tech+Nexus+-+the+home+of+Technology;Founder+%26+CEO%2C+Tribal+Tech+Nexus;CTO%2C+M-Ploy+%E2%80%94+go-mploy.com;Building+platforms+from+Eldoret%2C+Kenya;Smile+%E2%80%94+you+don%27t+own+all+the+problems" alt="Typing Animation"/>
 </div>
 
 ---
@@ -144,7 +146,11 @@
 
 ---
 
-## 🎮 INTERACTIVE MATRIX
+## 🎮 INTERACTIVE MATRIX GAMES
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="700"/>
+</div>
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true" alt="Contribution activity graph"/>
@@ -383,5 +389,5 @@ const ship = (page) =&gt;
 
 <div align="center">
   <h4>⭐ TRIBAL TECH NEXUS ⭐</h4>
-  <p><em>The Home of Technology...</em></p>
+  <p><em>- the home of Technology</em></p>
 </div>
