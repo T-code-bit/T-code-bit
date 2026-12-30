@@ -1,27 +1,109 @@
-<!-- ULTIMATE CYBERPUNK TRIBAL TERMINAL README — every claim below is real -->
+<!-- TRIBAL TERMINAL — premium profile README, left aligned, readable in dark and light themes. Every claim below is real. -->
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff0000,50:ff4500,100:ff1493,100:9400d3&height=150&section=header&text=BRIAN%20OLELA&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35" alt="Ultimate Cyberpunk Banner"/>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0B1F3A,55:1E3A5F,100:8A6D1F&height=180&section=header&text=BRIAN%20OLELA&fontSize=58&fontColor=ffffff&animation=twinkling&fontAlign=12&fontAlignY=38" alt="Brian Olela banner" width="100%"/>
+
+# Brian Olela
+
+**TRIBAL TECH NEXUS**
+*- the home of Technology*
+
+![Typing animation](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=26&duration=2500&pause=600&color=E8C766&center=false&vCenter=true&width=900&lines=Founder+%26+CEO%2C+Tribal+Tech+Nexus;CTO%2C+M-Ploy+%E2%80%94+go-mploy.com;Building+platforms+from+Eldoret%2C+Kenya;Smile+%E2%80%94+you+don%27t+own+all+the+problems#gh-dark-mode-only)
+![Typing animation](https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=26&duration=2500&pause=600&color=8A6D1F&center=false&vCenter=true&width=900&lines=Founder+%26+CEO%2C+Tribal+Tech+Nexus;CTO%2C+M-Ploy+%E2%80%94+go-mploy.com;Building+platforms+from+Eldoret%2C+Kenya;Smile+%E2%80%94+you+don%27t+own+all+the+problems#gh-light-mode-only)
+
+Software engineer and tech entrepreneur based in **Eldoret, Kenya**, building premium, phone-first platforms for businesses, PBOs, schools, clinics and jobseekers — websites, M-Pesa payment software, employability tools and captive-portal WiFi billing, all shipped live and verified on real phones.
+
+<a href="https://www.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/Tribal_Tech_Nexus-8A6D1F?style=for-the-badge&labelColor=0B1F3A" alt="Tribal Tech Nexus"/></a>
+<a href="https://brianolela.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/Portfolio-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Portfolio"/></a>
+<a href="https://www.go-mploy.com"><img src="https://img.shields.io/badge/M--Ploy-0E6B6B?style=for-the-badge&labelColor=0B1F3A" alt="M-Ploy"/></a>
+<a href="https://wa.me/254793264418"><img src="https://img.shields.io/badge/WhatsApp-1B7A43?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1F3A" alt="WhatsApp"/></a>
+<a href="mailto:tribaltechnexus@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1F3A" alt="Email"/></a>
+
+<br/>
 
 ---
 
-<h1 align="center">HYPERDRIVE TRIBAL TERMINAL</h1>
+## The Builder
 
-<p align="center"><strong>TRIBAL TECH NEXUS</strong><br/><em>- the home of Technology</em></p>
+<table>
+  <tr>
+    <td width="190" valign="top">
+      <img src="https://github.com/T-code-bit.png" alt="Brian Olela" width="170"/>
+    </td>
+    <td valign="top">
+      <strong>Code name:</strong> Brian Olela (Tribal)<br/><br/>
+      <strong>Faction:</strong> Tribal Tech Nexus — <em>the home of Technology</em><br/><br/>
+      <strong>Role:</strong> Founder &amp; CEO, Tribal Tech Nexus · CTO, M-Ploy<br/><br/>
+      <strong>Base:</strong> Eldoret, Kenya — building remotely for clients everywhere<br/><br/>
+      <strong>Status:</strong> Open to clients, collaboration and serious build work
+    </td>
+  </tr>
+</table>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=32&duration=2500&pause=500&color=FF1493&center=true&vCenter=true&width=1200&lines=Initializing+Tribal+Protocol...;Tribal+Tech+Nexus+-+the+home+of+Technology;Founder+%26+CEO%2C+Tribal+Tech+Nexus;CTO%2C+M-Ploy+%E2%80%94+go-mploy.com;Building+platforms+from+Eldoret%2C+Kenya;Smile+%E2%80%94+you+don%27t+own+all+the+problems" alt="Typing Animation"/>
-</div>
+<br/>
+
+**Specialization matrix**
+
+- **Full-stack web platforms** — TypeScript, React, Next.js, Node.js, Supabase
+- **M-Pesa payments** — Daraja STK Push, Till software, Paystack backup rails
+- **Employability tech** — verified jobs, ATS CV tools, skills academy, employer dashboards
+- **Captive-portal WiFi billing** — packages, vouchers, MikroTik-ready flows
+- **Premium phone-first websites** — PBOs, schools, clinics, hotels and SMEs
+- **Security hardening** — privacy, consent, locked-down data, safe defaults
+
+> Most production and client repositories are private. The live platforms below are the proof of work — public repos here are showcases and experiments.
+
+<br/>
 
 ---
 
+## Live Platforms
+
+Real products, live on the internet — open them, use them, judge the work.
+
+| Platform | What it is | Link |
+| :--- | :--- | :--- |
+| **Tribal Tech Nexus** | Parent brand — websites, platforms and everything tech, remote from Eldoret | [tribaltechnexus.co.ke](https://www.tribaltechnexus.co.ke) |
+| **M-Ploy** | Kenya employability platform — verified jobs, ATS CV builder, Skills Academy, marketplace | [go-mploy.com](https://www.go-mploy.com) |
+| **Tribal Online Pay** | Paid software for small businesses — each business connects its own M-Pesa Till | [pay.tribaltechnexus.co.ke](https://pay.tribaltechnexus.co.ke) |
+| **Arise Cross Women** | PBO website — impact, programmes and support, premium and phone-first | [arisecrosswomen.co.ke](https://www.arisecrosswomen.co.ke) |
+| **Millenium Counsellors** | Counselling organisation website — warm editorial design, nothing eliminated | [milleniumcounsellorsorganization.co.ke](https://www.milleniumcounsellorsorganization.co.ke) |
+| **LendLoop** | Full-stack tool lending — Clerk + Convex, server-side roles, no double-booking | [GitHub repo](https://github.com/T-code-bit/lendloop) |
+| **Luna Grace Travel** | Travel platform — real account login, WhatsApp enquiries, phone-first | [GitHub repo](https://github.com/T-code-bit/lunagracetravel) |
+| **KYU Connect** | Campus platform by Austine — contributor, 12 commits | [kyuconnect.vercel.app](https://kyuconnect.vercel.app) |
+
+<br/>
+
 ---
 
-## SYSTEM BOOT SEQUENCE
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b27&height=45&text=SYSTEM_IDENT_LOG:_TRIBAL&fontSize=18&fontColor=ff1493&border_color=ff1493&border_radius=5" width="100%"/>
-</div>
+## Tech Arsenal
+
+![Tech stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase,tailwind,git,github,vercel,linux,vscode,figma&theme=dark&perline=7#gh-dark-mode-only)
+![Tech stack](https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase,tailwind,git,github,vercel,linux,vscode,figma&theme=light&perline=7#gh-light-mode-only)
+
+<br/>
+
+<img src="https://img.shields.io/badge/TypeScript-1E3A5F?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-8A6D1F?style=for-the-badge&logo=javascript&logoColor=white" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/React-0E6B6B?style=for-the-badge&logo=react&logoColor=white" alt="React"/>
+<img src="https://img.shields.io/badge/Next.js-0B1F3A?style=for-the-badge&logo=next.js&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Node.js-1B7A43?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Supabase-0E6B6B?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase"/>
+<img src="https://img.shields.io/badge/PostgreSQL-334155?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/M--Pesa_Daraja-1B7A43?style=for-the-badge&labelColor=0B1F3A" alt="M-Pesa Daraja"/>
+<img src="https://img.shields.io/badge/Paystack-0E6B6B?style=for-the-badge&labelColor=0B1F3A" alt="Paystack"/>
+<img src="https://img.shields.io/badge/Convex-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Convex"/>
+<img src="https://img.shields.io/badge/Clerk-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Clerk"/>
+<img src="https://img.shields.io/badge/Vercel-0B1F3A?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel"/>
+
+<br/>
+
+**Also in the loadout:** REST APIs · WhatsApp integrations · PWA/APK builds · SEO and sitemaps · email branding · support ticketing
+
+<br/>
+
+---
+
+## System Boot Sequence
 
 ```text
   ████████╗██████╗░██╗██████╗░░█████╗░██╗░░░░░
@@ -31,363 +113,233 @@
   ░░░██║░░░██║░░██║██║██████╔╝██║░░██║███████╗
   ░░░╚═╝░░░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝╚══════╝
 
-  > USER ID: TRIBAL [AUTHORIZED]
-  > NAME: Brian Olela
-  > BASE: Eldoret, Kenya — building remotely
-  > ROLE: Founder & CEO, Tribal Tech Nexus · CTO, M-Ploy
-  > STACK: TypeScript · React · Node.js · Supabase
-  > STATUS: [████████████████████████████████] BUILDING
+  > USER ID : TRIBAL [AUTHORIZED]
+  > NAME    : Brian Olela
+  > BASE    : Eldoret, Kenya — building remotely
+  > ROLE    : Founder & CEO, Tribal Tech Nexus · CTO, M-Ploy
+  > STACK   : TypeScript · React · Node.js · Supabase
+  > STATUS  : [████████████████████████████████] BUILDING
 
-  [SYSTEM_READY]: PLATFORMS_LIVE...
+  [SYSTEM_READY] PLATFORMS_LIVE...
 ```
 
----
-
-## REAL-TIME SYSTEM MONITOR
-
-<div align="center">
-  <img src="https://img.shields.io/badge/LIVE_STATUS-BUILDING-ff0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/BASE-ELDORET%2C_KENYA-ff4500?style=for-the-badge&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/FOCUS-WEB_PLATFORMS-ff1493?style=for-the-badge&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/PAYMENTS-M--PESA_DARAJA-00ff00?style=for-the-badge&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/DESIGN-PHONE--FIRST-ffff00?style=for-the-badge&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/OPEN_TO-CLIENTS_%26_COLLABORATION-9400d3?style=for-the-badge&labelColor=000000"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=false&background=000000&ring=ff1493&fire=ff4500&currStreakLabel=ff0000&border=ff0000" alt="Contribution streak"/>
-</div>
+<br/>
 
 ---
 
-## THE BUILDER
+## Real-Time System Monitor
 
-<div align="center">
-  <img src="https://github.com/T-code-bit.png" alt="Brian Olela" width="220" style="border-radius:50%; border:8px solid #ff1493; box-shadow:0 0 50px #ff1493, 0 0 100px #ff4500, 0 0 150px #ff0000;"/>
-</div>
+<img src="https://img.shields.io/badge/LIVE_STATUS-BUILDING-8A6D1F?style=for-the-badge&labelColor=0B1F3A" alt="Live status"/>
+<img src="https://img.shields.io/badge/BASE-ELDORET%2C_KENYA-1E3A5F?style=for-the-badge&labelColor=0B1F3A" alt="Base"/>
+<img src="https://img.shields.io/badge/FOCUS-WEB_PLATFORMS-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Focus"/>
+<img src="https://img.shields.io/badge/PAYMENTS-M--PESA_DARAJA-1B7A43?style=for-the-badge&labelColor=0B1F3A" alt="Payments"/>
+<img src="https://img.shields.io/badge/DESIGN-PHONE--FIRST-0E6B6B?style=for-the-badge&labelColor=0B1F3A" alt="Design"/>
+<img src="https://img.shields.io/badge/OPEN_TO-CLIENTS_%26_COLLABORATION-334155?style=for-the-badge&labelColor=0B1F3A" alt="Open to"/>
 
-<div align="center">
-  <h2>CODE NAME: Brian Olela</h2>
-  <h3>FACTION: TRIBAL TECH NEXUS</h3>
-  <h4>ROLE: Founder &amp; CEO, Tribal Tech Nexus · CTO, M-Ploy</h4>
-</div>
+<br/>
 
-**Specialization Matrix:**
-- **Full-Stack Web Platforms** — TypeScript, React, Next.js, Node.js, Supabase
-- **M-Pesa Payments** — Daraja STK Push, Till software, Paystack backup rails
-- **Employability Tech** — jobs, ATS CV tools, skills academy, employer dashboards
-- **Captive-Portal WiFi Billing** — packages, vouchers, MikroTik-ready flows
-- **Premium Phone-First Websites** — PBOs, schools, clinics, hotels and SMEs
-- **Security Hardening** — privacy, consent, locked-down data, safe defaults
+![Contribution streak](https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=true&background=00000000&ring=E8C766&fire=E8C766&currStreakLabel=E8C766#gh-dark-mode-only)
+![Contribution streak](https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=default&hide_border=true&background=00000000&ring=8A6D1F&fire=8A6D1F&currStreakLabel=8A6D1F#gh-light-mode-only)
 
-> Most production and client repositories are private. The live platforms linked below are the proof of work — public repos here are showcases and experiments.
+<br/>
 
 ---
 
-## ULTIMATE WEAPONRY ARSENAL
+## Visitor Analytics
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase,tailwind,git,github,vercel,linux,vscode,figma&theme=dark&perline=7" alt="Tech stack"/>
-</div>
+<img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Profile%20Views&color=8A6D1F&style=for-the-badge&labelColor=0B1F3A" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=3730A3&labelColor=0B1F3A" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=0E6B6B&labelColor=0B1F3A" alt="Stars"/>
+<img src="https://img.shields.io/github/watchers/T-code-bit?label=Watchers&style=for-the-badge&logo=github&color=334155&labelColor=0B1F3A" alt="Watchers"/>
 
-<div align="center">
-  <img src="https://img.shields.io/badge/TypeScript-ff0000?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-ff4500?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-ff1493?style=for-the-badge&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Next.js-9400d3?style=for-the-badge&logo=next.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-00ff00?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Supabase-00ffff?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-ffa500?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/M--Pesa_Daraja-00a651?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Paystack-00c3f7?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Convex-ee342f?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Clerk-6c47ff?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-</div>
-
-**Also in the loadout:** REST APIs · WhatsApp integrations · PWA/APK builds · SEO &amp; sitemaps · email branding · support ticketing
+<br/>
 
 ---
 
-## VISITOR ANALYTICS & METRICS
+## Open Communication Channels
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Live%20Profile%20Counter&color=ff4500&style=for-the-badge" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=ff1493" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=00ff00" alt="Stars"/>
-  <img src="https://img.shields.io/github/watchers/T-code-bit?label=Watchers&style=for-the-badge&logo=github&color=ffff00" alt="Watchers"/>
-  <img src="https://img.shields.io/github/repo-size/T-code-bit/T-code-bit?label=Codebase%20Size&style=for-the-badge&logo=github&color=00ffff" alt="Repo size"/>
-</div>
+<a href="https://github.com/T-code-bit"><img src="https://img.shields.io/badge/GitHub_Profile-0B1F3A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="https://www.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/Tribal_Tech_Nexus-8A6D1F?style=for-the-badge&labelColor=0B1F3A" alt="Tribal Tech Nexus"/></a>
+<a href="https://brianolela.tribaltechnexus.co.ke"><img src="https://img.shields.io/badge/Portfolio-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Portfolio"/></a>
+<a href="https://www.go-mploy.com"><img src="https://img.shields.io/badge/M--Ploy-0E6B6B?style=for-the-badge&labelColor=0B1F3A" alt="M-Ploy"/></a>
+<a href="mailto:tribaltechnexus@gmail.com"><img src="https://img.shields.io/badge/Email-334155?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0B1F3A" alt="Email"/></a>
+<a href="https://wa.me/254793264418"><img src="https://img.shields.io/badge/WhatsApp-1B7A43?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=0B1F3A" alt="WhatsApp"/></a>
 
----
+<br/>
 
-## OPEN COMMUNICATION CHANNELS
+Need a website, a platform, M-Pesa payments or WiFi billing for your business or PBO? Start with the [Tribal Tech Nexus website](https://www.tribaltechnexus.co.ke) or message me on [WhatsApp](https://wa.me/254793264418) — Eldoret based, remote everywhere.
 
-<div align="center">
-  <a href="https://github.com/T-code-bit">
-    <img src="https://img.shields.io/badge/GitHub_Profile-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=ff0000"/>
-  </a>
-  <a href="https://www.tribaltechnexus.co.ke">
-    <img src="https://img.shields.io/badge/Tribal_Tech_Nexus-000000?style=for-the-badge&labelColor=ff4500"/>
-  </a>
-  <a href="https://brianolela.tribaltechnexus.co.ke">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=ff1493"/>
-  </a>
-  <a href="https://www.go-mploy.com">
-    <img src="https://img.shields.io/badge/M--Ploy-000000?style=for-the-badge&labelColor=9400d3"/>
-  </a>
-  <a href="mailto:tribaltechnexus@gmail.com">
-    <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=00ff00"/>
-  </a>
-  <a href="https://wa.me/254793264418">
-    <img src="https://img.shields.io/badge/WhatsApp-000000?style=for-the-badge&logo=whatsapp&logoColor=white&labelColor=25d366"/>
-  </a>
-</div>
+<br/>
 
 ---
 
-## INTERACTIVE MATRIX GAMES
+## Interactive Matrix Games
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="700"/>
-</div>
+<img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="700"/>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true" alt="Contribution activity graph"/>
-</div>
+<br/>
 
 ---
 
-## TRIBAL PHILOSOPHY
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Quote"/>
-</div>
+## Tribal Philosophy
 
 > *"Smile — you don't own all the problems."*
 >
 > Build it premium, build it real, verify it on the phone — then ship it.
 
----
-
-## POWER SOURCE & FUEL
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Powered_by-Building_in_Public-ff0000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Fueled_by-Eldoret_Energy-ff4500?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Driven_by-Unstoppable_Curiosity-ff1493?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Enhanced_by-AI--Assisted_Workflows-9400d3?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Protected_by-Security_Hardening-00ff00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Optimized_for-Phone--First_Users-ffff00?style=for-the-badge"/>
-</div>
+<br/>
 
 ---
 
-## MISSION OBJECTIVES
+## Power Source and Fuel
+
+<img src="https://img.shields.io/badge/Powered_by-Building_in_Public-8A6D1F?style=for-the-badge&labelColor=0B1F3A" alt="Powered by"/>
+<img src="https://img.shields.io/badge/Fueled_by-Eldoret_Energy-1E3A5F?style=for-the-badge&labelColor=0B1F3A" alt="Fueled by"/>
+<img src="https://img.shields.io/badge/Driven_by-Unstoppable_Curiosity-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Driven by"/>
+<img src="https://img.shields.io/badge/Enhanced_by-AI--Assisted_Workflows-0E6B6B?style=for-the-badge&labelColor=0B1F3A" alt="Enhanced by"/>
+<img src="https://img.shields.io/badge/Protected_by-Security_Hardening-1B7A43?style=for-the-badge&labelColor=0B1F3A" alt="Protected by"/>
+<img src="https://img.shields.io/badge/Optimized_for-Phone--First_Users-334155?style=for-the-badge&labelColor=0B1F3A" alt="Optimized for"/>
+
+<br/>
+
+---
+
+## Mission Objectives
 
 - [x] Found Tribal Tech Nexus and ship live client platforms
 - [x] Build M-Ploy — jobs, CV builder, Skills Academy, marketplace
 - [x] Ship Tribal Online Pay — M-Pesa Till software for small businesses
 - [x] Build captive-portal WiFi billing software
-- [x] Graduate Kenya Tech Frontiers presenting NexusShield &amp; Mazingira OS
+- [x] Graduate Kenya Tech Frontiers presenting NexusShield and Mazingira OS
 - [x] Contribute to KYU Connect
 - [ ] Officially launch M-Ploy to the public
 - [ ] Grow public showcase repos with screenshots and clean READMEs
-- [ ] Graduate BSc Project Planning &amp; Management — November 2027
+- [ ] Graduate BSc Project Planning and Management — November 2027
+
+<br/>
 
 ---
 
-## PERFORMANCE METRICS
+## Performance Metrics
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Contributions_Last_Year-1%2C797-ff0000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Longest_Streak-15_Days-ff4500?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Live_Platforms-Multiple-ff1493?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Design-Phone--First-9400d3?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Payments-Daraja_%2B_Paystack-00ff00?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Base-Eldoret%2C_Kenya-ffff00?style=flat-square"/>
-</div>
+<img src="https://img.shields.io/badge/Contributions_Last_Year-1%2C797-8A6D1F?style=flat-square&labelColor=0B1F3A" alt="Contributions"/>
+<img src="https://img.shields.io/badge/Longest_Streak-15_Days-1E3A5F?style=flat-square&labelColor=0B1F3A" alt="Longest streak"/>
+<img src="https://img.shields.io/badge/Live_Platforms-Multiple-3730A3?style=flat-square&labelColor=0B1F3A" alt="Live platforms"/>
+<img src="https://img.shields.io/badge/Design-Phone--First-0E6B6B?style=flat-square&labelColor=0B1F3A" alt="Design"/>
+<img src="https://img.shields.io/badge/Payments-Daraja_%2B_Paystack-1B7A43?style=flat-square&labelColor=0B1F3A" alt="Payments"/>
+<img src="https://img.shields.io/badge/Base-Eldoret%2C_Kenya-334155?style=flat-square&labelColor=0B1F3A" alt="Base"/>
+
+<br/>
 
 ---
 
-## FEATURED CODE SNIPPETS
+## Featured Code Snippets
 
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <h4>M-Pesa STK Pattern</h4>
-        <pre><code class="language-typescript">
-// Initiate, then confirm by callback —
-// never trust the prompt alone.
+**M-Pesa STK pattern** — initiate, then confirm by callback. Never trust the prompt alone.
+
+```typescript
 const stk = await daraja.stkPush({
   phone, amount, accountReference,
 });
 await orders.markPending(stk.CheckoutRequestID);
 // Callback verifies amount + receipt,
 // then the order flips to PAID.
-        </code></pre>
-      </td>
-      <td>
-        <h4>Phone-First Rule</h4>
-        <pre><code class="language-typescript">
-// If it doesn't shine on a phone,
-// it doesn't ship.
-const ship = (page) =&gt;
-  page.loadsFast &amp;&amp;
-  page.looksPremiumOnMobile &amp;&amp;
+```
+
+<br/>
+
+**Phone-first rule** — if it doesn't shine on a phone, it doesn't ship.
+
+```typescript
+const ship = (page) =>
+  page.loadsFast &&
+  page.looksPremiumOnMobile &&
   page.coreFlowVerified;
-        </code></pre>
-      </td>
-    </tr>
-  </table>
-</div>
+```
+
+<br/>
 
 ---
 
-## LATEST TRANSMISSIONS
+## Credentials and Training Log
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <h4>Tribal Tech Nexus</h4>
-        <p>Parent brand — websites, platforms and everything tech, remote from Eldoret.</p>
-        <a href="https://www.tribaltechnexus.co.ke">
-          <img src="https://img.shields.io/badge/Open_Site-FF6B6B?style=for-the-badge"/>
-        </a>
-      </td>
-      <td width="50%">
-        <h4>M-Ploy</h4>
-        <p>Kenya employability platform — verified jobs, ATS CV builder, Skills Academy.</p>
-        <a href="https://www.go-mploy.com">
-          <img src="https://img.shields.io/badge/Open_Site-4ECDC4?style=for-the-badge"/>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td width="50%">
-        <h4>Tribal Online Pay</h4>
-        <p>Paid software for small businesses — each business connects its own M-Pesa Till.</p>
-        <a href="https://pay.tribaltechnexus.co.ke">
-          <img src="https://img.shields.io/badge/Open_Site-FF1493?style=for-the-badge"/>
-        </a>
-      </td>
-      <td width="50%">
-        <h4>LendLoop</h4>
-        <p>Full-stack tool lending — Clerk + Convex, server-side roles, no double-booking.</p>
-        <a href="https://github.com/T-code-bit/lendloop">
-          <img src="https://img.shields.io/badge/Open_Repo-9400d3?style=for-the-badge&logo=github&logoColor=white"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
+<img src="https://img.shields.io/badge/Diploma-Software_Development-8A6D1F?style=for-the-badge&labelColor=0B1F3A" alt="Diploma"/>
+<img src="https://img.shields.io/badge/BSc-Project_Planning_%26_Management-1E3A5F?style=for-the-badge&labelColor=0B1F3A" alt="BSc"/>
+<img src="https://img.shields.io/badge/University_of_Eldoret-Graduating_Nov_2027-0E6B6B?style=for-the-badge&labelColor=0B1F3A" alt="University of Eldoret"/>
+<img src="https://img.shields.io/badge/Kenya_Tech_Frontiers-2026_Graduate-3730A3?style=for-the-badge&labelColor=0B1F3A" alt="Kenya Tech Frontiers"/>
 
----
-
-## CREDENTIALS & TRAINING LOG
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Diploma-Software_Development-ff9900?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/BSc-Project_Planning_%26_Management-4285f4?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/University_of_Eldoret-Graduating_Nov_2027-006400?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Kenya_Tech_Frontiers-2026_Graduate-FF0000?style=for-the-badge"/>
-</div>
+<br/>
 
 - **Kenya Tech Frontiers: Pathways for a Virtual Workforce** (American Spaces / Be The Leader), 2026 — presented **NexusShield** cybersecurity framework and **Mazingira OS** concept at American Corner Nakuru
-- **BSc Project Planning &amp; Management**, University of Eldoret — graduating November 2027
+- **BSc Project Planning and Management**, University of Eldoret — graduating November 2027
 - **Diploma in Software Development**
 
----
-
-## FUTURE ROADMAP
-
-<div align="center">
-  <h3>2027 Vision</h3>
-  <ul>
-    <li>Launch M-Ploy officially and grow verified jobs + Skills Academy</li>
-    <li>Grow Tribal Online Pay with more small businesses on their own Tills</li>
-    <li>Pilot Tribal Nexus WiFi captive portal with real hotspots</li>
-    <li>Turn more Eldoret, Kisumu and Nairobi SMEs/PBOs into live websites</li>
-    <li>Earn GitHub achievements honestly — merged PRs, showcases, contributions</li>
-  </ul>
-</div>
+<br/>
 
 ---
 
-## FUN FACTS FROM THE TERMINAL
+## Future Roadmap — 2027 Vision
 
-<div align="center">
-  <table>
-    <tr>
-      <td><strong>Debugging Mode</strong></td>
-      <td>Reproduce it on the phone first — status codes don't count</td>
-    </tr>
-    <tr>
-      <td><strong>Design Standard</strong></td>
-      <td>Premium on phone, tablet, laptop and desktop — every screen</td>
-    </tr>
-    <tr>
-      <td><strong>Build Pattern</strong></td>
-      <td>Short directive in, live verified platform out</td>
-    </tr>
-    <tr>
-      <td><strong>Superpower</strong></td>
-      <td>Turning one-line ideas into shipped products</td>
-    </tr>
-    <tr>
-      <td><strong>Motto</strong></td>
-      <td>Smile — you don't own all the problems</td>
-    </tr>
-  </table>
-</div>
+- Launch M-Ploy officially and grow verified jobs and the Skills Academy
+- Grow Tribal Online Pay with more small businesses on their own Tills
+- Pilot Tribal Nexus WiFi captive portal with real hotspots
+- Turn more Eldoret, Kisumu and Nairobi SMEs and PBOs into live websites
+- Earn GitHub achievements honestly — merged PRs, showcases, contributions
+
+<br/>
 
 ---
 
-## ACTIVITY TIMELINE
+## Fun Facts From the Terminal
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true" alt="Activity timeline"/>
-</div>
+| | |
+| :--- | :--- |
+| **Debugging mode** | Reproduce it on the phone first — status codes don't count |
+| **Design standard** | Premium on phone, tablet, laptop and desktop — every screen |
+| **Build pattern** | Short directive in, live verified platform out |
+| **Superpower** | Turning one-line ideas into shipped products |
+| **Motto** | Smile — you don't own all the problems |
 
----
-
-## SIGNAL FROM THE TERMINAL
-
-<div align="center">
-  <blockquote>
-    <p>"Smile — you don't own all the problems."</p>
-    <cite>— Brian Olela, Tribal Tech Nexus</cite>
-  </blockquote>
-  <blockquote>
-    <p>TRIBAL NEXUS on Google: 4.9 from 7 reviews (December 2026).</p>
-    <cite>— Google Business Profile</cite>
-  </blockquote>
-</div>
+<br/>
 
 ---
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,25:ff4500,50:ff1493,75:9400d3,100:00ff00&height=150&section=footer" alt="Ultimate Footer"/>
-</div>
+## Activity Timeline
 
-<p align="center">
-  <img src="https://img.shields.io/badge/©_2026_TRIBAL_TECH_NEXUS-ff1493?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Built_in_Eldoret%2C_Kenya-ff0000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Made_with_love_by_Tribal_Tech_Nexus-9400d3?style=flat-square"/>
-</p>
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true#gh-dark-mode-only)
+![Contribution activity graph](https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=github&hide_border=true&area=true#gh-light-mode-only)
+
+<br/>
 
 ---
 
-<div align="center">
-  <h3>WARNING: VIEWING THIS PROFILE MAY CAUSE BUILDING ENERGY</h3>
-  <p><em>Enter at your own risk. Builders only.</em></p>
-</div>
+## Signal From the Terminal
+
+> "Smile — you don't own all the problems."
+>
+> — Brian Olela, Tribal Tech Nexus
+
+> TRIBAL NEXUS on Google: 4.9 from 7 reviews (December 2026).
+>
+> — Google Business Profile
+
+<br/>
 
 ---
 
-<div align="center">
-  <h4>TRIBAL TECH NEXUS</h4>
-  <p><em>- the home of Technology</em></p>
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,50:1E3A5F,100:8A6D1F&height=130&section=footer" alt="Footer banner" width="100%"/>
+
+<img src="https://img.shields.io/badge/Copyright_2026-Tribal_Tech_Nexus-8A6D1F?style=flat-square&labelColor=0B1F3A" alt="Copyright"/>
+<img src="https://img.shields.io/badge/Built_in-Eldoret%2C_Kenya-1E3A5F?style=flat-square&labelColor=0B1F3A" alt="Built in Eldoret"/>
+<img src="https://img.shields.io/badge/Made_with_love_by-Tribal_Tech_Nexus-3730A3?style=flat-square&labelColor=0B1F3A" alt="Made with love"/>
+
+<br/>
+
+**WARNING: VIEWING THIS PROFILE MAY CAUSE BUILDING ENERGY**
+
+*Enter at your own risk. Builders only.*
+
+<br/>
+
+**TRIBAL TECH NEXUS**
+*- the home of Technology*
