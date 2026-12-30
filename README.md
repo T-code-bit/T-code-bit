@@ -1,4 +1,4 @@
-<!-- 🔥 ULTIMATE CYBERPUNK TRIBAL TERMINAL README — every claim below is real 🔥 -->
+<!-- ULTIMATE CYBERPUNK TRIBAL TERMINAL README — every claim below is real -->
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff0000,50:ff4500,100:ff1493,100:9400d3&height=150&section=header&text=BRIAN%20OLELA&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35" alt="Ultimate Cyberpunk Banner"/>
@@ -6,9 +6,9 @@
 
 ---
 
-<h1 align="center">🚀 HYPERDRIVE TRIBAL TERMINAL 🚀</h1>
+<h1 align="center">HYPERDRIVE TRIBAL TERMINAL</h1>
 
-<p align="center"><strong>⭐ TRIBAL TECH NEXUS ⭐</strong><br/><em>- the home of Technology</em></p>
+<p align="center"><strong>TRIBAL TECH NEXUS</strong><br/><em>- the home of Technology</em></p>
 
 <div align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=32&duration=2500&pause=500&color=FF1493&center=true&vCenter=true&width=1200&lines=Initializing+Tribal+Protocol...;Tribal+Tech+Nexus+-+the+home+of+Technology;Founder+%26+CEO%2C+Tribal+Tech+Nexus;CTO%2C+M-Ploy+%E2%80%94+go-mploy.com;Building+platforms+from+Eldoret%2C+Kenya;Smile+%E2%80%94+you+don%27t+own+all+the+problems" alt="Typing Animation"/>
@@ -18,7 +18,7 @@
 
 ---
 
-## ⚡ SYSTEM BOOT SEQUENCE
+## SYSTEM BOOT SEQUENCE
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b27&height=45&text=SYSTEM_IDENT_LOG:_TRIBAL&fontSize=18&fontColor=ff1493&border_color=ff1493&border_radius=5" width="100%"/>
 </div>
@@ -43,7 +43,7 @@
 
 ---
 
-## 🖥️ REAL-TIME SYSTEM MONITOR
+## REAL-TIME SYSTEM MONITOR
 
 <div align="center">
   <img src="https://img.shields.io/badge/LIVE_STATUS-BUILDING-ff0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=000000"/>
@@ -60,31 +60,31 @@
 
 ---
 
-## 💀 THE BUILDER
+## THE BUILDER
 
 <div align="center">
   <img src="https://github.com/T-code-bit.png" alt="Brian Olela" width="220" style="border-radius:50%; border:8px solid #ff1493; box-shadow:0 0 50px #ff1493, 0 0 100px #ff4500, 0 0 150px #ff0000;"/>
 </div>
 
 <div align="center">
-  <h2>🎖️ CODE NAME: Brian Olela 🎖️</h2>
-  <h3>🏴‍☠️ FACTION: TRIBAL TECH NEXUS 🏴‍☠️</h3>
-  <h4>⚔️ ROLE: Founder &amp; CEO, Tribal Tech Nexus · CTO, M-Ploy ⚔️</h4>
+  <h2>CODE NAME: Brian Olela</h2>
+  <h3>FACTION: TRIBAL TECH NEXUS</h3>
+  <h4>ROLE: Founder &amp; CEO, Tribal Tech Nexus · CTO, M-Ploy</h4>
 </div>
 
 **Specialization Matrix:**
-- 🔥 **Full-Stack Web Platforms** — TypeScript, React, Next.js, Node.js, Supabase
-- 💳 **M-Pesa Payments** — Daraja STK Push, Till software, Paystack backup rails
-- 💼 **Employability Tech** — jobs, ATS CV tools, skills academy, employer dashboards
-- 📶 **Captive-Portal WiFi Billing** — packages, vouchers, MikroTik-ready flows
-- 🌐 **Premium Phone-First Websites** — PBOs, schools, clinics, hotels and SMEs
-- 🔒 **Security Hardening** — privacy, consent, locked-down data, safe defaults
+- **Full-Stack Web Platforms** — TypeScript, React, Next.js, Node.js, Supabase
+- **M-Pesa Payments** — Daraja STK Push, Till software, Paystack backup rails
+- **Employability Tech** — jobs, ATS CV tools, skills academy, employer dashboards
+- **Captive-Portal WiFi Billing** — packages, vouchers, MikroTik-ready flows
+- **Premium Phone-First Websites** — PBOs, schools, clinics, hotels and SMEs
+- **Security Hardening** — privacy, consent, locked-down data, safe defaults
 
-> 🔒 Most production and client repositories are private. The live platforms linked below are the proof of work — public repos here are showcases and experiments.
+> Most production and client repositories are private. The live platforms linked below are the proof of work — public repos here are showcases and experiments.
 
 ---
 
-## 🛠️ ULTIMATE WEAPONRY ARSENAL
+## ULTIMATE WEAPONRY ARSENAL
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,postgres,supabase,tailwind,git,github,vercel,linux,vscode,figma&theme=dark&perline=7" alt="Tech stack"/>
@@ -109,7 +109,7 @@
 
 ---
 
-## 📊 VISITOR ANALYTICS & METRICS
+## VISITOR ANALYTICS & METRICS
 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Live%20Profile%20Counter&color=ff4500&style=for-the-badge" alt="Profile views"/>
@@ -121,7 +121,7 @@
 
 ---
 
-## 📡 OPEN COMMUNICATION CHANNELS
+## OPEN COMMUNICATION CHANNELS
 
 <div align="center">
   <a href="https://github.com/T-code-bit">
@@ -146,7 +146,7 @@
 
 ---
 
-## 🎮 INTERACTIVE MATRIX GAMES
+## INTERACTIVE MATRIX GAMES
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="700"/>
@@ -158,7 +158,7 @@
 
 ---
 
-## 💭 TRIBAL PHILOSOPHY
+## TRIBAL PHILOSOPHY
 
 <div align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" alt="Quote"/>
@@ -170,7 +170,7 @@
 
 ---
 
-## ⚡ POWER SOURCE & FUEL
+## POWER SOURCE & FUEL
 
 <div align="center">
   <img src="https://img.shields.io/badge/Powered_by-Building_in_Public-ff0000?style=for-the-badge"/>
@@ -183,7 +183,7 @@
 
 ---
 
-## 🎯 MISSION OBJECTIVES
+## MISSION OBJECTIVES
 
 - [x] Found Tribal Tech Nexus and ship live client platforms
 - [x] Build M-Ploy — jobs, CV builder, Skills Academy, marketplace
@@ -197,7 +197,7 @@
 
 ---
 
-## 📈 PERFORMANCE METRICS
+## PERFORMANCE METRICS
 
 <div align="center">
   <img src="https://img.shields.io/badge/Contributions_Last_Year-1%2C797-ff0000?style=flat-square"/>
@@ -210,13 +210,13 @@
 
 ---
 
-## 💻 FEATURED CODE SNIPPETS
+## FEATURED CODE SNIPPETS
 
 <div align="center">
   <table>
     <tr>
       <td>
-        <h4>💳 M-Pesa STK Pattern</h4>
+        <h4>M-Pesa STK Pattern</h4>
         <pre><code class="language-typescript">
 // Initiate, then confirm by callback —
 // never trust the prompt alone.
@@ -229,7 +229,7 @@ await orders.markPending(stk.CheckoutRequestID);
         </code></pre>
       </td>
       <td>
-        <h4>📱 Phone-First Rule</h4>
+        <h4>Phone-First Rule</h4>
         <pre><code class="language-typescript">
 // If it doesn't shine on a phone,
 // it doesn't ship.
@@ -245,20 +245,20 @@ const ship = (page) =&gt;
 
 ---
 
-## 📰 LATEST TRANSMISSIONS
+## LATEST TRANSMISSIONS
 
 <div align="center">
   <table>
     <tr>
       <td width="50%">
-        <h4>🏢 Tribal Tech Nexus</h4>
+        <h4>Tribal Tech Nexus</h4>
         <p>Parent brand — websites, platforms and everything tech, remote from Eldoret.</p>
         <a href="https://www.tribaltechnexus.co.ke">
           <img src="https://img.shields.io/badge/Open_Site-FF6B6B?style=for-the-badge"/>
         </a>
       </td>
       <td width="50%">
-        <h4>💼 M-Ploy</h4>
+        <h4>M-Ploy</h4>
         <p>Kenya employability platform — verified jobs, ATS CV builder, Skills Academy.</p>
         <a href="https://www.go-mploy.com">
           <img src="https://img.shields.io/badge/Open_Site-4ECDC4?style=for-the-badge"/>
@@ -267,14 +267,14 @@ const ship = (page) =&gt;
     </tr>
     <tr>
       <td width="50%">
-        <h4>💳 Tribal Online Pay</h4>
+        <h4>Tribal Online Pay</h4>
         <p>Paid software for small businesses — each business connects its own M-Pesa Till.</p>
         <a href="https://pay.tribaltechnexus.co.ke">
           <img src="https://img.shields.io/badge/Open_Site-FF1493?style=for-the-badge"/>
         </a>
       </td>
       <td width="50%">
-        <h4>🧰 LendLoop</h4>
+        <h4>LendLoop</h4>
         <p>Full-stack tool lending — Clerk + Convex, server-side roles, no double-booking.</p>
         <a href="https://github.com/T-code-bit/lendloop">
           <img src="https://img.shields.io/badge/Open_Repo-9400d3?style=for-the-badge&logo=github&logoColor=white"/>
@@ -286,7 +286,7 @@ const ship = (page) =&gt;
 
 ---
 
-## 🎓 CREDENTIALS & TRAINING LOG
+## CREDENTIALS & TRAINING LOG
 
 <div align="center">
   <img src="https://img.shields.io/badge/Diploma-Software_Development-ff9900?style=for-the-badge"/>
@@ -295,49 +295,49 @@ const ship = (page) =&gt;
   <img src="https://img.shields.io/badge/Kenya_Tech_Frontiers-2026_Graduate-FF0000?style=for-the-badge"/>
 </div>
 
-- 🚀 **Kenya Tech Frontiers: Pathways for a Virtual Workforce** (American Spaces / Be The Leader), 2026 — presented **NexusShield** cybersecurity framework and **Mazingira OS** concept at American Corner Nakuru
-- 🏫 **BSc Project Planning &amp; Management**, University of Eldoret — graduating November 2027
-- 🎓 **Diploma in Software Development**
+- **Kenya Tech Frontiers: Pathways for a Virtual Workforce** (American Spaces / Be The Leader), 2026 — presented **NexusShield** cybersecurity framework and **Mazingira OS** concept at American Corner Nakuru
+- **BSc Project Planning &amp; Management**, University of Eldoret — graduating November 2027
+- **Diploma in Software Development**
 
 ---
 
-## 🎯 FUTURE ROADMAP
+## FUTURE ROADMAP
 
 <div align="center">
-  <h3>🚀 2027 Vision</h3>
+  <h3>2027 Vision</h3>
   <ul>
-    <li>💼 Launch M-Ploy officially and grow verified jobs + Skills Academy</li>
-    <li>💳 Grow Tribal Online Pay with more small businesses on their own Tills</li>
-    <li>📶 Pilot Tribal Nexus WiFi captive portal with real hotspots</li>
-    <li>🌐 Turn more Eldoret, Kisumu and Nairobi SMEs/PBOs into live websites</li>
-    <li>⭐ Earn GitHub achievements honestly — merged PRs, showcases, contributions</li>
+    <li>Launch M-Ploy officially and grow verified jobs + Skills Academy</li>
+    <li>Grow Tribal Online Pay with more small businesses on their own Tills</li>
+    <li>Pilot Tribal Nexus WiFi captive portal with real hotspots</li>
+    <li>Turn more Eldoret, Kisumu and Nairobi SMEs/PBOs into live websites</li>
+    <li>Earn GitHub achievements honestly — merged PRs, showcases, contributions</li>
   </ul>
 </div>
 
 ---
 
-## 🎪 FUN FACTS FROM THE TERMINAL
+## FUN FACTS FROM THE TERMINAL
 
 <div align="center">
   <table>
     <tr>
-      <td>🎭 <strong>Debugging Mode</strong></td>
+      <td><strong>Debugging Mode</strong></td>
       <td>Reproduce it on the phone first — status codes don't count</td>
     </tr>
     <tr>
-      <td>📱 <strong>Design Standard</strong></td>
+      <td><strong>Design Standard</strong></td>
       <td>Premium on phone, tablet, laptop and desktop — every screen</td>
     </tr>
     <tr>
-      <td>🌙 <strong>Build Pattern</strong></td>
+      <td><strong>Build Pattern</strong></td>
       <td>Short directive in, live verified platform out</td>
     </tr>
     <tr>
-      <td>🔮 <strong>Superpower</strong></td>
+      <td><strong>Superpower</strong></td>
       <td>Turning one-line ideas into shipped products</td>
     </tr>
     <tr>
-      <td>💭 <strong>Motto</strong></td>
+      <td><strong>Motto</strong></td>
       <td>Smile — you don't own all the problems</td>
     </tr>
   </table>
@@ -345,7 +345,7 @@ const ship = (page) =&gt;
 
 ---
 
-## 📊 ACTIVITY TIMELINE
+## ACTIVITY TIMELINE
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true" alt="Activity timeline"/>
@@ -353,7 +353,7 @@ const ship = (page) =&gt;
 
 ---
 
-## 💬 SIGNAL FROM THE TERMINAL
+## SIGNAL FROM THE TERMINAL
 
 <div align="center">
   <blockquote>
@@ -361,7 +361,7 @@ const ship = (page) =&gt;
     <cite>— Brian Olela, Tribal Tech Nexus</cite>
   </blockquote>
   <blockquote>
-    <p>TRIBAL NEXUS on Google: 4.9★ from 7 reviews (December 2026).</p>
+    <p>TRIBAL NEXUS on Google: 4.9 from 7 reviews (December 2026).</p>
     <cite>— Google Business Profile</cite>
   </blockquote>
 </div>
@@ -381,13 +381,13 @@ const ship = (page) =&gt;
 ---
 
 <div align="center">
-  <h3>⚠️ WARNING: VIEWING THIS PROFILE MAY CAUSE BUILDING ENERGY ⚠️</h3>
+  <h3>WARNING: VIEWING THIS PROFILE MAY CAUSE BUILDING ENERGY</h3>
   <p><em>Enter at your own risk. Builders only.</em></p>
 </div>
 
 ---
 
 <div align="center">
-  <h4>⭐ TRIBAL TECH NEXUS ⭐</h4>
+  <h4>TRIBAL TECH NEXUS</h4>
   <p><em>- the home of Technology</em></p>
 </div>
