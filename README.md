@@ -15,53 +15,6 @@
 
 <br/>
 
-<h2 align="center">INTERACTIVE MATRIX</h2>
-
-<p align="center">The contribution snake, Tribal style.</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="800"/>
-</p>
-
-<br/>
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:9D174D,100:3B0764&height=4" alt="Divider" width="100%"/>
-
-<br/>
-
-<h2 align="center">COMBAT RECORD</h2>
-
-<br/>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=true&background=00000000&ring=F472B6&fire=EA580C&currStreakLabel=F472B6&sideLabels=F59E0B&dates=A78BFA#gh-dark-mode-only" alt="Contribution streak"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=default&hide_border=true&background=00000000&ring=9D174D&fire=EA580C&currStreakLabel=9D174D#gh-light-mode-only" alt="Contribution streak"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true&color=F472B6&line=EA580C&point=F59E0B#gh-dark-mode-only" alt="Contribution activity graph"/>
-</p>
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=github&hide_border=true&area=true#gh-light-mode-only" alt="Contribution activity graph"/>
-</p>
-
-<br/>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Profile%20Views&color=EA580C&style=for-the-badge&labelColor=0D0221" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=9D174D&labelColor=0D0221" alt="Followers"/>
-  <img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=6D28D9&labelColor=0D0221" alt="Stars"/>
-</p>
-
-<br/>
-
 <p align="center">
   <strong>Software Engineer &nbsp;·&nbsp; Founder &amp; CEO, Tribal Tech Nexus &nbsp;·&nbsp; CTO, M-Ploy</strong>
 </p>
@@ -187,6 +140,23 @@
 
 <br/>
 
+<h2 align="center">INTERACTIVE MATRIX</h2>
+
+<p align="center">The contribution snake, Tribal style.</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/T-code-bit/T-code-bit/main/assets/tribal-snake-game.svg" alt="Dark Snake Game" width="800"/>
+</p>
+
+<br/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F59E0B,50:9D174D,100:3B0764&height=4" alt="Divider" width="100%"/>
+
+<br/>
+
 <h2 align="center">WHAT I BUILD</h2>
 
 <br/>
@@ -298,6 +268,43 @@ const tribal = {
 <p align="center">[ ] &nbsp; Pilot Tribal Nexus WiFi captive portal with real hotspots</p>
 <p align="center">[ ] &nbsp; Turn more Eldoret, Kisumu and Nairobi SMEs and PBOs into live websites</p>
 <p align="center">[ ] &nbsp; Graduate BSc Project Planning and Management — November 2027</p>
+
+<br/>
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:9D174D,50:3B0764,100:0D0221&height=4" alt="Divider" width="100%"/>
+
+<br/>
+
+<h2 align="center">COMBAT RECORD</h2>
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=true&background=00000000&ring=F472B6&fire=EA580C&currStreakLabel=F472B6&sideLabels=F59E0B&dates=A78BFA#gh-dark-mode-only" alt="Contribution streak"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=default&hide_border=true&background=00000000&ring=9D174D&fire=EA580C&currStreakLabel=9D174D#gh-light-mode-only" alt="Contribution streak"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true&color=F472B6&line=EA580C&point=F59E0B#gh-dark-mode-only" alt="Contribution activity graph"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=github&hide_border=true&area=true#gh-light-mode-only" alt="Contribution activity graph"/>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Profile%20Views&color=EA580C&style=for-the-badge&labelColor=0D0221" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=9D174D&labelColor=0D0221" alt="Followers"/>
+  <img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=6D28D9&labelColor=0D0221" alt="Stars"/>
+</p>
+
+<br/>
 
 <br/>
 <br/>
