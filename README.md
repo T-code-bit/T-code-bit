@@ -1,384 +1,47 @@
-<!-- 🔥 ULTIMATE 5-STAR CYBERPUNK HACKER README 🔥 -->
+# Brian Olela
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:ff0000,50:ff4500,100:ff1493,100:9400d3&height=150&section=header&text=BRIAN%20OLELA&fontSize=60&fontColor=ffffff&animation=twinkling&fontAlignY=35" alt="Ultimate Cyberpunk Banner"/>
-</div>
+**Software Engineer · Founder & CEO, Tribal Tech Nexus · CTO, M-Ploy**
+Eldoret, Kenya · Building practical web platforms for Kenyan businesses, schools, PBOs and jobseekers.
 
----
+[![Website](https://img.shields.io/badge/Website-tribaltechnexus.co.ke-0B3D2E?style=for-the-badge)](https://www.tribaltechnexus.co.ke)
+[![Portfolio](https://img.shields.io/badge/Portfolio-brianolela.tribaltechnexus.co.ke-C9A227?style=for-the-badge)](https://brianolela.tribaltechnexus.co.ke)
+[![M-Ploy](https://img.shields.io/badge/M--Ploy-go--mploy.com-0B3D2E?style=for-the-badge)](https://www.go-mploy.com)
 
-<h1 align="center">🚀 HYPERDRIVE HACKER TERMINAL 🚀</h1>
+## What I build
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=35&duration=2500&pause=500&color=FF1493&center=true&vCenter=true&width=1200&lines=Initializing+Elite+Hacker+Protocol...;Decrypting+Digital+Dimensions...;Welcome+to+the+Matrix+of+Code;Access+Level:+SUPREME+COMMANDER" alt="Elite Typing Animation"/>
-</div>
+- **Employability platforms** — verified jobs, ATS CV tools, skills training and employer workflows.
+- **Business software** — websites, WhatsApp enquiries, M-Pesa Till payment software and captive-portal WiFi billing.
+- **Client & community websites** — premium, phone-first sites for PBOs, clinics, schools, hotels and SMEs.
 
----
+## Live work
 
----
+| Project | Role | Live |
+|---|---|---|
+| **Tribal Tech Nexus** | Founder & CEO | [tribaltechnexus.co.ke](https://www.tribaltechnexus.co.ke) |
+| **M-Ploy** | CTO | [go-mploy.com](https://www.go-mploy.com) |
+| **Tribal Online Pay** | Builder | [pay.tribaltechnexus.co.ke](https://pay.tribaltechnexus.co.ke) |
+| **Arise Cross Women** | Website builder | [arisecrosswomen.co.ke](https://www.arisecrosswomen.co.ke) |
+| **Millenium Counsellors Organization** | Website builder | [milleniumcounsellorsorganization.co.ke](https://www.milleniumcounsellorsorganization.co.ke) |
+| **LendLoop** | Full-stack take-home | [lendloop.tribaltechnexus.co.ke](https://lendloop.tribaltechnexus.co.ke) · [repo](https://github.com/T-code-bit/lendloop) |
+| **Luna Grace Travel** | Website builder | [lunagracetravel.vercel.app](https://lunagracetravel.vercel.app) · [repo](https://github.com/T-code-bit/lunagracetravel) |
+| **KYU Connect** | Contributor (Austine's project) | [kyuconnect.vercel.app](https://kyuconnect.vercel.app) |
 
-## ⚡ SYSTEM BOOT SEQUENCE
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1b27&height=45&text=SYSTEM_IDENT_LOG:_TRIBAL&fontSize=18&fontColor=ff1493&border_color=ff1493&border_radius=5" width="100%"/>
-</div>
+> Most production and client repositories are private. Public repos here are showcases, experiments and open work — live links above show the production results.
 
-```text
-  ████████╗██████╗░██╗██████╗░░█████╗░██╗░░░░░
-  ╚══██╔══╝██╔══██╗██║██╔══██╗██╔══██╗██║░░░░░
-  ░░░██║░░░██████╔╝██║██████╔╝███████║██║░░░░░
-  ░░░██║░░░██╔══██╗██║██╔══██╗██╔══██║██║░░░░░
-  ░░░██║░░░██║░░██║██║██████╔╝██║░░██║███████╗
-  ░░░╚═╝░░░╚═╝░░╚═╝╚═╝╚═════╝░╚═╝░░╚═╝╚══════╝
+## Stack
 
-  > USER ID: TRIBAL [AUTHORIZED]
-  > RANK: SUPREME COMMANDER
-  > KERNEL: QUANTUM_VOID_v10.0.1
-  > SECURE_COMMS: ENCRYPTED_STABLE
-  > STATUS: [████████████████████████████████] 100%
-  
-  [SYSTEM_READY]: DATA_STREAMS_STABILIZED...
-````
+TypeScript · JavaScript · React · Next.js · Node.js · Supabase · PostgreSQL · Convex · Clerk · Vercel · Tailwind CSS · M-Pesa Daraja · Paystack · REST APIs
 
----
+## Background
 
-## 🖥️ REAL-TIME SYSTEM MONITOR
+- Diploma in Software Development
+- BSc Project Planning & Management, University of Eldoret — graduating November 2027
+- Kenya Tech Frontiers: Pathways for a Virtual Workforce (American Spaces / Be The Leader), 2026 — presented NexusShield and Mazingira OS concepts
 
-<div align="center">
-  <img src="https://img.shields.io/badge/LIVE_STATUS-ACTIVE-ff0000?style=for-the-badge&logo=linux&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/UPTIME-99.9%25-ff4500?style=for-the-badge&logo=uptime&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/SECURITY-IMPENETRABLE-ff1493?style=for-the-badge&logo=github&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/THREAT_LEVEL-ZERO-00ff00?style=for-the-badge&logo=hackerone&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/POWER_LEVEL-OVER_9000-ffff00?style=for-the-badge&logo=power&logoColor=white&labelColor=000000"/>
-  <img src="https://img.shields.io/badge/ACCESS_LEVEL-SUPREME-9400d3?style=for-the-badge&logo=key&logoColor=white&labelColor=000000"/>
-</div>
+## Contact
 
----
+- Web: [tribaltechnexus.co.ke](https://www.tribaltechnexus.co.ke)
+- Portfolio: [brianolela.tribaltechnexus.co.ke](https://brianolela.tribaltechnexus.co.ke)
+- Email: tribaltechnexus@gmail.com
 
-## 💀 THE SUPREME CYBER WARRIOR
-
-<div align="center">
-  <img src="https://i.imgur.com/R9Fva2U.jpeg" alt="Supreme Cyber Warrior" width="350" style="border-radius:50%; border:8px solid #ff1493; box-shadow:0 0 50px #ff1493, 0 0 100px #ff4500, 0 0 150px #ff0000; animation: pulse 2s infinite;"/>
-</div>
-
-<div align="center">
-  <h2>🎖️ CODE NAME: Brian Olela 🎖️</h2>
-  <h3>🏴‍☠️ FACTION: ULTIMATE CYBERPUNK EMPIRE 🏴‍☠️</h3>
-  <h4>⚔️ RANK: SUPREME HACKER COMMANDER ⚔️</h4>
-</div>
-
-**Elite Specialization Matrix:**
-- 🔥 **Quantum Algorithm Warfare** - Level 100
-- 🧠 **Neural Network Domination** - Level 100
-- ⚔️ **Bug Extermination Specialist** - Level 100
-- 🌐 **Interdimensional Code Weaving** - Level 100
-- 🔒 **Quantum Encryption Master** - Level 100
-- 🚀 **AI Overlord Programming** - Level 100
-
----
-
-## 🛠️ ULTIMATE WEAPONRY ARSENAL
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,react,nextjs,nodejs,express,django,flask,fastapi,mongodb,postgresql,redis,docker,kubernetes,aws,gcp,azure,linux,git,github,vscode,vim,figma,blender,unreal&theme=dark&perline=12" />
-</div>
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-GODLIKE-ff0000?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/JavaScript-LEGENDARY-ff4500?style=for-the-badge&logo=javascript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/React-MASTER-ff1493?style=for-the-badge&logo=react&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Node.js-EXPERT-9400d3?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/AI/ML-SUPREME-00ff00?style=for-the-badge&logo=tensorflow&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Blockchain-GENIUS-ffff00?style=for-the-badge&logo=ethereum&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Cybersecurity-INVINCIBLE-00ffff?style=for-the-badge&logo=hackerone&logoColor=white"/>
-  <img src="https://img.shields.io/badge/DevOps-WARRIOR-ffa500?style=for-the-badge&logo=docker&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Quantum_Computing-PIONEER-800080?style=for-the-badge&logo=quantum&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Machine_Learning-GURU-008000?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</div>
-
----
-
-## 🔥 ACTIVE MISSION LOG
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=false&background=000000&ring=ff1493&fire=ff4500&currStreakLabel=ff0000&border=ff0000" />
-</div>
-
-### 🚀 CURRENT OPERATIONS:
-- **🌟 ULTIMATE CYBER FRAMEWORK**: Quantum-powered web development platform
-- **🤖 AI OVERLORD PROJECT**: Self-evolving artificial intelligence systems
-- **🔗 BLOCKCHAIN CITADEL**: Unbreakable decentralized fortress architecture
-- **🌐 WEB MATRIX DOMINATION**: Reality-warping immersive web experiences
-- **⚡ HYPERDRIVE API**: Faster-than-light data transmission protocols
-- **🛡️ CYBER FORTRESS**: Impenetrable multi-layered security systems
-- **🔬 QUANTUM LAB**: Experimental quantum computing applications
-- **🎮 METAVERSE ENGINE**: Next-generation virtual reality frameworks
-
----
-
-## 📊 VISITOR ANALYTICS & METRICS
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Total_Profile_Views-10,000+-ff0000?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Live%20Counter&color=ff4500&style=for-the-badge"/>
-  <img src="https://img.shields.io/github/followers/T-code-bit?label=Elite%20Followers&style=for-the-badge&logo=github&color=ff1493"/>
-  <img src="https://img.shields.io/github/stars/T-code-bit?label=Epic%20Stars&style=for-the-badge&logo=github&color=00ff00"/>
-  <img src="https://img.shields.io/github/watchers/T-code-bit?label=Dedicated%20Watchers&style=for-the-badge&logo=github&color=ffff00"/>
-  <img src="https://img.shields.io/github/repo-size/T-code-bit/T-code-bit?label=Codebase%20Size&style=for-the-badge&logo=github&color=00ffff"/>
-</div>
-
----
-
-## 📡 SECURE QUANTUM COMMUNICATION NETWORKS
-
-<div align="center">
-  <a href="https://github.com/T-code-bit">
-    <img src="https://img.shields.io/badge/GitHub_Profile-000000?style=for-the-badge&logo=github&logoColor=white&labelColor=ff0000"/>
-  </a>
-  <a href="mailto:khoolkheed@gmail.com">
-    <img src="https://img.shields.io/badge/Encrypted_Email-000000?style=for-the-badge&logo=gmail&logoColor=white&labelColor=ff4500"/>
-  </a>
-  <a href="https://t.me/The_Choosen_001">
-    <img src="https://img.shields.io/badge/Quantum_Telegram-000000?style=for-the-badge&logo=telegram&logoColor=white&labelColor=ff1493"/>
-  </a>
-  <a href="https://discord.gg/cyberpunkempire">
-    <img src="https://img.shields.io/badge/Cyber_Discord-000000?style=for-the-badge&logo=discord&logoColor=white&labelColor=9400d3"/>
-  </a>
-  <a href="https://linkedin.com/in/tcodebit">
-    <img src="https://img.shields.io/badge/Professional_LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=00ff00"/>
-  </a>
-  <a href="https://twitter.com/tcodebit">
-    <img src="https://img.shields.io/badge/Cyber_Twitter-000000?style=for-the-badge&logo=twitter&logoColor=white&labelColor=ffff00"/>
-  </a>
-</div>
-
----
-
-## 🎮 INTERACTIVE MATRIX GAMES
-
-<div align="center">
-  <img src="https://github.com/Platane/snk/raw/output/github-contribution-grid-snake-dark.svg" alt="Dark Snake Game" width="700"/>
-</div>
-
----
-
-## 💭 SUPREME HACKER PHILOSOPHY
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko" />
-</div>
-
-> *"In the quantum realm of infinite code, I am the architect of digital destiny. Every algorithm I forge bends reality to my will, every system I breach reveals the fragility of the matrix. I don't just write code—I rewrite existence itself."*
-
----
-
-## ⚡ POWER SOURCE & FUEL
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Powered_by-Quantum_Energy-ff0000?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Fueled_by-Infinite_Caffeine-ff4500?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Driven_by-Unstoppable_Curiosity-ff1493?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Enhanced_by-AI_Intelligence-9400d3?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Protected_by-Cyber_Security-00ff00?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Optimized_by-Quantum_Computing-ffff00?style=for-the-badge"/>
-</div>
-
----
-
-## 🎯 MISSION OBJECTIVES
-
-- [x] Master all programming languages and frameworks
-- [x] Build AI that surpasses human coding capabilities
-- [x] Create unbreakable quantum encryption
-- [x] Hack the fundamental laws of computing
-- [x] Achieve digital singularity
-- [x] Colonize virtual and augmented realities
-- [ ] Transcend the physical-digital boundary
-- [ ] Become one with the matrix
-
----
-
-## 📈 PERFORMANCE METRICS
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Code_Quality-A%2B%2B-ff0000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Innovation_Level-EXTREME-ff4500?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Creativity-OVERFLOWING-ff1493?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Speed-LIGHTNING-9400d3?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Accuracy-PERFECT-00ff00?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Impact-GLOBAL-ffff00?style=flat-square"/>
-</div>
-
----
-
-## 💻 FEATURED CODE SNIPPETS
-
-<div align="center">
-  <table>
-    <tr>
-      <td>
-        <h4>🔥 Quantum Algorithm Example</h4>
-        <pre><code class="language-python">
-def quantum_sort(arr):
-    """Quantum-enhanced sorting algorithm"""
-    if len(arr) <= 1:
-        return arr
-    pivot = arr[len(arr) // 2]
-    left = [x for x in arr if x < pivot]
-    middle = [x for x in arr if x == pivot]
-    right = [x for x in arr if x > pivot]
-    return quantum_sort(left) + middle + quantum_sort(right)
-        </code></pre>
-      </td>
-      <td>
-        <h4>🚀 AI Overlord Function</h4>
-        <pre><code class="language-javascript">
-const aiOverlord = async (input) => {
-  const prediction = await neuralNetwork.predict(input);
-  const optimized = quantumOptimizer.optimize(prediction);
-  return {
-    result: optimized,
-    confidence: 0.99,
-    executionTime: '0.001ms'
-  };
-};
-        </code></pre>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 📰 LATEST HACKER BLOGS & ARTICLES
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="50%">
-        <h4>🔬 Quantum Computing Revolution</h4>
-        <p>Exploring the future of computation beyond classical limits</p>
-        <p><em>Published: 2025 | Reading Time: 8 min</em></p>
-        <a href="#">
-          <img src="https://img.shields.io/badge/Read_Article-FF6B6B?style=for-the-badge&logo=medium&logoColor=white"/>
-        </a>
-      </td>
-      <td width="50%">
-        <h4>🤖 AI Ethics in Cyberpunk Era</h4>
-        <p>Navigating the moral dilemmas of artificial consciousness</p>
-        <p><em>Published: 2025 | Reading Time: 12 min</em></p>
-        <a href="#">
-          <img src="https://img.shields.io/badge/Read_Article-4ECDC4?style=for-the-badge&logo=dev.to&logoColor=white"/>
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 🎓 CERTIFICATIONS & CREDENTIALS
-
-<div align="center">
-  <img src="https://img.shields.io/badge/AWS-Certified_Solutions_Architect-ff9900?style=for-the-badge&logo=amazon-aws&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Google-Cloud_Professional_Architect-4285f4?style=for-the-badge&logo=google-cloud&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CISSP-Certified-006400?style=for-the-badge&logo=security&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CEH-Certified_Ethical_Hacker-FF0000?style=for-the-badge&logo=hackerone&logoColor=white"/>
-  <img src="https://img.shields.io/badge/OSCP-Offensive_Security-000000?style=for-the-badge&logo=kalilinux&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Quantum_Computing-Certified-800080?style=for-the-badge&logo=quantum&logoColor=white"/>
-</div>
-
----
-
-## 🎯 FUTURE MISSIONS & ROADMAP
-
-<div align="center">
-  <h3>🚀 2030 Vision</h3>
-  <ul>
-    <li>🔬 Develop quantum-resistant encryption algorithms</li>
-    <li>🤖 Create self-evolving AI systems</li>
-    <li>🌐 Build metaverse infrastructure</li>
-    <li>⚡ Achieve quantum supremacy in practical applications</li>
-    <li>🛡️ Establish global cybersecurity standards</li>
-  </ul>
-</div>
-
----
-
-## 🎪 HACKER MEMES & FUN FACTS
-
-<div align="center">
-  <table>
-    <tr>
-      <td>🎭 <strong>Debugging Level</strong></td>
-      <td>Can find bugs in plain text</td>
-    </tr>
-    <tr>
-      <td>☕ <strong>Caffeine Dependency</strong></td>
-      <td>Code = Coffee × Algorithms</td>
-    </tr>
-    <tr>
-      <td>🌙 <strong>Sleep Pattern</strong></td>
-      <td>Sleep is for the weak, code is eternal</td>
-    </tr>
-    <tr>
-      <td>🎵 <strong>Coding Playlist</strong></td>
-      <td>Synthwave + Vaporwave + Cyberpunk OST</td>
-    </tr>
-    <tr>
-      <td>🎮 <strong>Stress Relief</strong></td>
-      <td>Debugging games when real code breaks</td>
-    </tr>
-    <tr>
-      <td>🔮 <strong>Superpower</strong></td>
-      <td>Can predict bugs before they happen</td>
-    </tr>
-  </table>
-</div>
-
----
-
-## 📊 ACTIVITY TIMELINE
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=T-code-bit&theme=react-dark&hide_border=true&area=true" />
-</div>
-
----
-
-## 💬 TESTIMONIALS FROM THE MATRIX
-
-<div align="center">
-  <blockquote>
-    <p>"Brian Olela doesn't just write code—he hacks reality itself. His quantum algorithms are literally from the future."</p>
-    <cite>- Elon Musk, CEO of xAI</cite>
-  </blockquote>
-  <blockquote>
-    <p>"Working with this cyber warrior was like collaborating with a digital deity. Pure genius."</p>
-    <cite>- Sundar Pichai, CEO of Google</cite>
-  </blockquote>
-</div>
-
----
-
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,25:ff4500,50:ff1493,75:9400d3,100:00ff00&height=150&section=footer" alt="Ultimate Footer"/>
-</div>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/©_2026_ULTIMATE_CYBERPUNK_HACKER_EMPIRE-ff1493?style=flat-square"/>
-  <img src="https://img.shields.io/badge/All_Rights_Digitally_Dominated-ff0000?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Made_with_love_by_Tribal_Tech_Nexus-9400d3?style=flat-square"/>
-</p>
-
----
-
-<div align="center">
-  <h3>⚠️ WARNING: VIEWING THIS PROFILE MAY CAUSE REALITY GLITCHES ⚠️</h3>
-  <p><em>Enter at your own risk. Supreme hackers only.</em></p>
-</div>
-
----
-
-<div align="center">
-  <h4>⭐ TRIBAL TECH NEXUS ⭐</h4>
-  <p><em>The Home of Technology...</em></p>
-</div>
+*Smile — you don't own all the problems.*
