@@ -295,12 +295,12 @@ const tribal = {
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=T-code-bit&show_icons=true&include_all_commits=true&count_private=true&card_width=450&hide_border=false&border_color=9D174D&bg_color=135,0D0221,3B0764&title_color=F472B6&text_color=FFFFFF&icon_color=F59E0B&ring_color=EA580C&custom_title=Tribal%20Combat%20Stats#gh-dark-mode-only" alt="GitHub stats: stars, commits, pull requests, issues and rank" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-code-bit&layout=compact&langs_count=6&card_width=450&hide_border=false&border_color=9D174D&bg_color=135,3B0764,0D0221&title_color=F59E0B&text_color=FFFFFF#gh-dark-mode-only" alt="Top languages" width="49%"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=T-code-bit&show_icons=true&include_all_commits=true&count_private=true&card_width=450&hide_border=false&border_color=9D174D&bg_color=135,0D0221,3B0764&title_color=F472B6&text_color=FFFFFF&icon_color=F59E0B&ring_color=EA580C&custom_title=Tribal%20Combat%20Stats#gh-dark-mode-only" alt="GitHub stats: stars, commits, pull requests, issues and rank" width="49%"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=T-code-bit&layout=compact&langs_count=6&card_width=450&hide_border=false&border_color=9D174D&bg_color=135,3B0764,0D0221&title_color=F59E0B&text_color=FFFFFF#gh-dark-mode-only" alt="Top languages" width="49%"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=T-code-bit&show_icons=true&include_all_commits=true&count_private=true&card_width=450&hide_border=false&border_color=EA580C&bg_color=135,FFF7ED,FDE68A&title_color=9D174D&text_color=0D0221&icon_color=EA580C&ring_color=9D174D&custom_title=Tribal%20Combat%20Stats#gh-light-mode-only" alt="GitHub stats: stars, commits, pull requests, issues and rank" width="49%"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-code-bit&layout=compact&langs_count=6&card_width=450&hide_border=false&border_color=EA580C&bg_color=135,FDE68A,FFF7ED&title_color=9D174D&text_color=0D0221#gh-light-mode-only" alt="Top languages" width="49%"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=T-code-bit&show_icons=true&include_all_commits=true&count_private=true&card_width=450&hide_border=false&border_color=EA580C&bg_color=135,FFF7ED,FDE68A&title_color=9D174D&text_color=0D0221&icon_color=EA580C&ring_color=9D174D&custom_title=Tribal%20Combat%20Stats#gh-light-mode-only" alt="GitHub stats: stars, commits, pull requests, issues and rank" width="49%"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=T-code-bit&layout=compact&langs_count=6&card_width=450&hide_border=false&border_color=EA580C&bg_color=135,FDE68A,FFF7ED&title_color=9D174D&text_color=0D0221#gh-light-mode-only" alt="Top languages" width="49%"/>
 </p>
 
 <br/>
