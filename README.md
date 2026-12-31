@@ -281,10 +281,26 @@ const tribal = {
 <br/>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=dark&hide_border=true&background=00000000&ring=F472B6&fire=EA580C&currStreakLabel=F472B6&sideLabels=F59E0B&dates=A78BFA#gh-dark-mode-only" alt="Contribution streak"/>
+  <strong>Total contributions &nbsp;·&nbsp; Current streak &nbsp;·&nbsp; Longest streak &nbsp;·&nbsp; Stars, commits, pull requests and issues &nbsp;·&nbsp; Top languages</strong><br/>
+  <em>Private and public contributions both count on this profile.</em>
+</p>
+
+<br/>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=T-code-bit&theme=dark&hide_border=false&background=0D0221&border=9D174D&stroke=F59E0B&ring=F472B6&fire=EA580C&currStreakNum=FFFFFF&sideNums=F59E0B&currStreakLabel=F472B6&sideLabels=FDBA74&dates=A78BFA&card_width=920&card_height=215#gh-dark-mode-only" alt="Total contributions, current streak and longest streak" width="920"/>
 </p>
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=T-code-bit&theme=default&hide_border=true&background=00000000&ring=9D174D&fire=EA580C&currStreakLabel=9D174D#gh-light-mode-only" alt="Contribution streak"/>
+  <img src="https://streak-stats.demolab.com/?user=T-code-bit&theme=default&hide_border=false&background=FFF7ED&border=EA580C&stroke=9D174D&ring=EA580C&fire=EA580C&currStreakNum=0D0221&sideNums=9D174D&currStreakLabel=EA580C&sideLabels=9D174D&dates=6D28D9&card_width=920&card_height=215#gh-light-mode-only" alt="Total contributions, current streak and longest streak" width="920"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=T-code-bit&show_icons=true&include_all_commits=true&count_private=true&card_width=450&hide_border=false&border_color=9D174D&bg_color=135,0D0221,3B0764&title_color=F472B6&text_color=FFFFFF&icon_color=F59E0B&ring_color=EA580C&custom_title=Tribal%20Combat%20Stats#gh-dark-mode-only" alt="GitHub stats: stars, commits, pull requests, issues and rank" width="49%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-code-bit&layout=compact&langs_count=6&card_width=450&hide_border=false&border_color=9D174D&bg_color=135,3B0764,0D0221&title_color=F59E0B&text_color=FFFFFF#gh-dark-mode-only" alt="Top languages" width="49%"/>
+</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=T-code-bit&show_icons=true&include_all_commits=true&count_private=true&card_width=450&hide_border=false&border_color=EA580C&bg_color=135,FFF7ED,FDE68A&title_color=9D174D&text_color=0D0221&icon_color=EA580C&ring_color=9D174D&custom_title=Tribal%20Combat%20Stats#gh-light-mode-only" alt="GitHub stats: stars, commits, pull requests, issues and rank" width="49%"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=T-code-bit&layout=compact&langs_count=6&card_width=450&hide_border=false&border_color=EA580C&bg_color=135,FDE68A,FFF7ED&title_color=9D174D&text_color=0D0221#gh-light-mode-only" alt="Top languages" width="49%"/>
 </p>
 
 <br/>
@@ -302,6 +318,7 @@ const tribal = {
   <img src="https://komarev.com/ghpvc/?username=T-code-bit&label=Profile%20Views&color=EA580C&style=for-the-badge&labelColor=0D0221" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/T-code-bit?label=Followers&style=for-the-badge&logo=github&color=9D174D&labelColor=0D0221" alt="Followers"/>
   <img src="https://img.shields.io/github/stars/T-code-bit?label=Stars&style=for-the-badge&logo=github&color=6D28D9&labelColor=0D0221" alt="Stars"/>
+  <img src="https://img.shields.io/badge/Contributions-Private_%2B_Public-EA580C?style=for-the-badge&logo=github&logoColor=white&labelColor=0D0221" alt="Private and public contributions count"/>
 </p>
 
 <br/>
