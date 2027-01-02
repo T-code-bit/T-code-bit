@@ -119,9 +119,9 @@
       <p><code>milleniumcounsellorsorganization.co.ke</code></p>
     </td>
     <td align="center" width="50%" valign="top">
-      <h3><a href="https://github.com/T-code-bit/lendloop">LendLoop</a></h3>
-      <p>Full-stack tool lending — Clerk + Convex,<br/>server-side roles, no double-booking.</p>
-      <p><code>github.com/T-code-bit/lendloop</code></p>
+      <h3><a href="https://edu.tribaltechnexus.co.ke">Nexus School</a></h3>
+      <p>School management preview — admissions,<br/>M-Pesa fees, exams, SMS, parent portal.</p>
+      <p><code>edu.tribaltechnexus.co.ke</code></p>
     </td>
   </tr>
 </table>
